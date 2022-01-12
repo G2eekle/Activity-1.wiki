@@ -4,5 +4,5 @@ Welcome to KLE ENGINNERING EXPLORATION LAB
 | ----- | ---- | ------- | ------- | ----- |
 | 01. | Prathamesh Vantamutte | Chikkodi | Sports |    
 | 02. | Amit Hadimani | Mudalgi | Sports | 
-| 03. | Abhishek Kulagude | Belagavi | Sports |
+| 03. | Abhishek Kulagude | Belagavi | Sports | ![](https://github.com/G2eekle/Activity-1/blob/main/1642001793072.jpg)
 | 04.| Pallavi Autade | Vijaypura | Dancing | 
