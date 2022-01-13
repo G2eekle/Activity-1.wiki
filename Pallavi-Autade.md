@@ -3,4 +3,4 @@
 |Pallavi|chemical|traveling|      |VIJAYAPUREA
 |Amit|mechanical|reading|![](https://github.com/G2eekle/Activity-1/blob/main/AMIT.jpg)|mudalgi|
 |Abhishek|civil|swimming|-----|belgum|
-|pratmesh|civil|singing |------|darwad|
+|pratmesh|civil|singing |![](https://github.com/G2eekle/Activity-1/blob/main/PRATHMESH.jpg)|darwad|
